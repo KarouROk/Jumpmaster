@@ -1,4 +1,5 @@
 # Jump Master
+<img width="986" height="733" alt="Screenshot 2026-11-30 at 16 16 04" src="https://github.com/user-attachments/assets/32163bf0-e115-4214-b5c7-de4a308057ed" />
 
 **Jump Master** is my first Python project, originally created in gymnasium (high school) as a Swiss Federal Maturité project. 
 It is a 2D platformer built with **Pygame**, complete with levels, moving platforms, hazards, sound effects, and score tracking.
@@ -26,3 +27,5 @@ It is a 2D platformer built with **Pygame**, complete with levels, moving platfo
 
 Made this as my first Python project in gymnasium for my Maturité. 
 It was my first time putting together a game loop, sprites, and collisions in Pygame, and I'm keeping it here as an early milestone.
+
+

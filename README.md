@@ -22,5 +22,7 @@ It is a 2D platformer built with **Pygame**, complete with levels, moving platfo
    ```bash
    pip install pygame
 
+## Background
+
 Made this as my first Python project in gymnasium for my Maturité. 
 It was my first time putting together a game loop, sprites, and collisions in Pygame, and I'm keeping it here as an early milestone.
